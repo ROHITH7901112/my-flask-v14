@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Basic Hindi</title>
     <link rel="stylesheet" href="path/to/your/styles.css">
+    <link rel="shortcut icon" type="image/x-icon" href="/static/sample.ico" />
 </head>
 <style>
     body {
@@ -277,45 +278,46 @@ header img {
                 </div>
                 <p>This Course Includes</p>
                 <ul>
-                    <li>Thorough coverage of Prathamic syllabus outlined by Dakshin Bharat Hindi Prachara Sabha.</li>
-                    <li>Comprehensive study materials including practice papers, tests, and quizzes.</li>
-                    <li>Live interactive classes with experienced Hindi educators.</li>
-                    <li>Focus on language fluency, grammar, and vocabulary.</li>
-                    <li>Personalized attention and feedback to address individual learning needs.</li>
-                    <li>Proven strategies to excel in the Prathamic exam.</li>
+                    <li>Introduction to the Hindi Alphabet (Devanagari Script) with pronunciation and writing practice.</li>
+                    <li>Basic Grammar and Sentence Structure covering nouns, pronouns, verbs, and tenses.</li>
+                    <li>Essential Vocabulary and Common Phrases for everyday conversations, shopping, and travel.</li>
+                    <li>Cultural Insights into Hindi festivals, customs, food, and social etiquette.</li>
+                    <li>Practical Reading, Writing, and Speaking Exercises to build fluency and comprehension.</li>
                 </ul>
                 <button onclick="window.location.href='{{ url_for('registration_page') }}'">Enroll Now</button>
             </div>
         </div>
         <h2>Overview</h2>
-        <p>Embark on your journey to excellence in Hindi with our comprehensive Prathamic Exam Preparation course. Designed specifically to guide you through the Dakshin Bharat Hindi Prachara Sabha Prathamic exam, this course equips you with the essential language skills and exam strategies you need to succeed. Whether you’re a beginner or looking to refine your Hindi proficiency, our expert instructors will be your mentors every step of the way.</p>
+        <p>Embark on your journey to mastering Hindi with our comprehensive Basic Hindi Course. Designed for beginners, this course provides a solid foundation in the Hindi language, covering essential vocabulary, grammar, and cultural insights. Whether you're starting from scratch or looking to improve your language skills, our expert instructors will guide you through interactive lessons and practical exercises to help you achieve fluency and confidence in Hindi.</p>
         <h2>Who Should Enroll?</h2>
         <ul>
-            <li>Students preparing for the Dakshin Bharat Hindi Prachara Sabha Prathamic exam.</li>
-            <li>Hindi language enthusiasts seeking to enhance their language skills and cultural understanding.</li>
-            <li>Individuals interested in building a strong foundation in Hindi language and grammar.</li>
+            <li>Beginners looking to learn Hindi from scratch.</li>
+            <li>Language enthusiasts seeking to enhance their Hindi vocabulary and conversational skills.</li>
+            <li>Individuals interested in gaining a deeper understanding of Hindi grammar and sentence structure.</li>
+            <li>Anyone looking to explore and appreciate Hindi culture, festivals, and traditions.</li>
+            <li>Travelers and professionals who need practical Hindi language skills for daily interactions.</li>
         </ul>
         <h2>Course Details</h2>
         <ul>
-            <li>Thorough coverage of Prathamic syllabus outlined by Dakshin Bharat Hindi Prachara Sabha.</li>
-            <li>Comprehensive study materials including practice papers, tests, and quizzes.</li>
+            <li>Introduction to the Hindi Alphabet (Devanagari Script) with pronunciation and writing practice.</li>
+            <li>Basic Grammar and Sentence Structure covering nouns, pronouns, verbs, and tenses.</li>
+            <li>Essential Vocabulary and Common Phrases for everyday conversations, shopping, and travel.</li>
             <li>Live interactive classes with experienced Hindi educators.</li>
-            <li>Focus on language fluency, grammar, and vocabulary.</li>
-            <li>Personalized attention and feedback to address individual learning needs.</li>
-            <li>Proven strategies to excel in the Prathamic exam.</li>
+            <li>Cultural Insights into Hindi festivals, customs, food, and social etiquette.</li>
+            <li>Practical Reading, Writing, and Speaking Exercises to build fluency and comprehension.</li>
         </ul>
     </div>
     <footer>
-        <div class="footer-container">
+        <div class="footer-container" style="background: #05559c; color: white; padding: 20px 0;">
             <div class="footer-links">
                 <h3>Quick Links</h3>
                 <ul>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> About Us</a></li>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> Contact Us</a></li>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> Privacy Policy</a></li>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> Terms & Condition</a></li>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> Other Policies</a></li>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> FAQs & Help</a></li>
+                    <li><a href="{{ url_for('aboutus') }}"><img src="/static/arrow.png" alt="Arrow"> About Us</a></li>
+                    <li><a href="{{ url_for('contact') }}"><img src="/static/arrow.png" alt="Arrow"> Contact Us</a></li>
+                    <li><a href="{{ url_for('PrivacyPolicy') }}"><img src="/static/arrow.png" alt="Arrow"> Privacy Policy</a></li>
+                    <li><a href="{{ url_for('TermsCondition') }}"><img src="/static/arrow.png" alt="Arrow"> Terms & Condition</a></li>
+                    <li><a href="{{ url_for('otherpolicies') }}"><img src="/static/arrow.png" alt="Arrow"> Other Policies</a></li>
+                    <li><a href="{{ url_for('FAQs') }}"><img src="/static/arrow.png" alt="Arrow"> FAQs & Help</a></li>
                 </ul>
             </div>
             <div class="footer-contact">
@@ -337,15 +339,17 @@ header img {
                 </div>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p>© Hindo.in, All Right Reserved. Designed By Hindo.in</p>
-            <div class="footer-links-right">
-                <a href="#">Home</a>
-                <span>|</span>
-                <a href="#">Cookies</a>
-                <span>|</span>
-                <a href="#">FAQs</a>
-            </div>
+        <p></p>
+        <div class="footer-bottom" style="background: #05559c; color: white; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center;">
+            <p><span style="text-decoration: underline;">© Hindo.in</span>, All Right Reserved. Designed By Hindo.in
+                <div class="footer-links-right">
+                    <a href="{{ url_for('landing_page') }}" style="color: white; margin-right: 10px;">Home</a>
+                    <span style="color: white; margin-right: 10px;">|</span>
+                    <a href="{{ url_for('cookies') }}" style="color: white; margin-right: 10px;">Cookies</a>
+                    <span style="color: white; margin-right: 10px;">|</span>
+                    <a href="{{ url_for('FAQs') }}" style="color: white;">FAQs</a>
+                </div>
+                
         </div>
     </footer>
     <script>

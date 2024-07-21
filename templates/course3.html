@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Basic Hindi</title>
+    <link rel="shortcut icon" type="image/x-icon" href="/static/sample.ico" />
     <link rel="stylesheet" href="path/to/your/styles.css">
 </head>
 <style>
@@ -267,12 +268,12 @@ header img {
     </header>
     <div class="container">
         <div class="course-header">
-            <img src="/static/course-1.jpg" alt="Course Image">
+            <img src="/static/course-3.jpg" alt="Course Image">
             <div class="course-details">
-                <h2>Basic Hindi</h2>
-                <div class="price">Rs. 3540 <span>*Inclusive of GST</span></div>
+                <h2>Prathamic</h2>
+                <div class="price">Rs. 4720 <span>*Inclusive of GST</span></div>
                 <div class="info">
-                    <div><i class="fa fa-clock"></i> 3 Months</div>
+                    <div><i class="fa fa-clock"></i> 6 Months</div>
                     <div><i class="fa fa-users"></i> 15 Students</div>
                 </div>
                 <p>This Course Includes</p>
@@ -306,16 +307,16 @@ header img {
         </ul>
     </div>
     <footer>
-        <div class="footer-container">
+        <div class="footer-container" style="background: #05559c; color: white; padding: 20px 0;">
             <div class="footer-links">
                 <h3>Quick Links</h3>
                 <ul>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> About Us</a></li>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> Contact Us</a></li>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> Privacy Policy</a></li>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> Terms & Condition</a></li>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> Other Policies</a></li>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> FAQs & Help</a></li>
+                    <li><a href="{{ url_for('aboutus') }}"><img src="/static/arrow.png" alt="Arrow"> About Us</a></li>
+                    <li><a href="{{ url_for('contact') }}"><img src="/static/arrow.png" alt="Arrow"> Contact Us</a></li>
+                    <li><a href="{{ url_for('PrivacyPolicy') }}"><img src="/static/arrow.png" alt="Arrow"> Privacy Policy</a></li>
+                    <li><a href="{{ url_for('TermsCondition') }}"><img src="/static/arrow.png" alt="Arrow"> Terms & Condition</a></li>
+                    <li><a href="{{ url_for('otherpolicies') }}"><img src="/static/arrow.png" alt="Arrow"> Other Policies</a></li>
+                    <li><a href="{{ url_for('FAQs') }}"><img src="/static/arrow.png" alt="Arrow"> FAQs & Help</a></li>
                 </ul>
             </div>
             <div class="footer-contact">
@@ -337,15 +338,17 @@ header img {
                 </div>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p>© Hindo.in, All Right Reserved. Designed By Hindo.in</p>
-            <div class="footer-links-right">
-                <a href="#">Home</a>
-                <span>|</span>
-                <a href="#">Cookies</a>
-                <span>|</span>
-                <a href="#">FAQs</a>
-            </div>
+        <p></p>
+        <div class="footer-bottom" style="background: #05559c; color: white; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center;">
+            <p><span style="text-decoration: underline;">© Hindo.in</span>, All Right Reserved. Designed By Hindo.in
+                <div class="footer-links-right">
+                    <a href="{{ url_for('landing_page') }}" style="color: white; margin-right: 10px;">Home</a>
+                    <span style="color: white; margin-right: 10px;">|</span>
+                    <a href="{{ url_for('cookies') }}" style="color: white; margin-right: 10px;">Cookies</a>
+                    <span style="color: white; margin-right: 10px;">|</span>
+                    <a href="{{ url_for('FAQs') }}" style="color: white;">FAQs</a>
+                </div>
+                
         </div>
     </footer>
     <script>

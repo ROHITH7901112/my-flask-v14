@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Basic Hindi</title>
+    <link rel="shortcut icon" type="image/x-icon" href="/static/sample.ico" />
     <link rel="stylesheet" href="path/to/your/styles.css">
 </head>
 <style>
@@ -267,9 +268,9 @@ header img {
     </header>
     <div class="container">
         <div class="course-header">
-            <img src="/static/course-1.jpg" alt="Course Image">
+            <img src="/static/course-2.jpg" alt="Course Image">
             <div class="course-details">
-                <h2>Basic Hindi</h2>
+                <h2>Spoken Hindi</h2>
                 <div class="price">Rs. 3540 <span>*Inclusive of GST</span></div>
                 <div class="info">
                     <div><i class="fa fa-clock"></i> 3 Months</div>
@@ -277,45 +278,47 @@ header img {
                 </div>
                 <p>This Course Includes</p>
                 <ul>
-                    <li>Thorough coverage of Prathamic syllabus outlined by Dakshin Bharat Hindi Prachara Sabha.</li>
-                    <li>Comprehensive study materials including practice papers, tests, and quizzes.</li>
-                    <li>Live interactive classes with experienced Hindi educators.</li>
-                    <li>Focus on language fluency, grammar, and vocabulary.</li>
-                    <li>Personalized attention and feedback to address individual learning needs.</li>
-                    <li>Proven strategies to excel in the Prathamic exam.</li>
-                </ul>
+                    <li>Interactive speaking sessions to enhance conversational skills.</li>
+                    <li>Practice common dialogues for real-life situations, including greetings, shopping, and travel.</li>
+                    <li>Pronunciation and accent training to improve clarity and understanding.</li>
+                    <li>Role-playing exercises to build confidence in speaking Hindi.</li>
+                    <li>Listening comprehension activities using audio clips and conversations.</li>
+                    <li>Feedback and correction to help refine speaking abilities and fluency.</li>
+                </ul>                
                 <button onclick="window.location.href='{{ url_for('registration_page') }}'">Enroll Now</button>
             </div>
         </div>
         <h2>Overview</h2>
-        <p>Embark on your journey to excellence in Hindi with our comprehensive Prathamic Exam Preparation course. Designed specifically to guide you through the Dakshin Bharat Hindi Prachara Sabha Prathamic exam, this course equips you with the essential language skills and exam strategies you need to succeed. Whether you’re a beginner or looking to refine your Hindi proficiency, our expert instructors will be your mentors every step of the way.</p>
-        <h2>Who Should Enroll?</h2>
-        <ul>
-            <li>Students preparing for the Dakshin Bharat Hindi Prachara Sabha Prathamic exam.</li>
-            <li>Hindi language enthusiasts seeking to enhance their language skills and cultural understanding.</li>
-            <li>Individuals interested in building a strong foundation in Hindi language and grammar.</li>
+        <p>Our Spoken Hindi course is designed to help you communicate effectively and confidently in Hindi. Whether you're a beginner or looking to improve your conversational skills, this course offers interactive speaking sessions, real-life dialogues, and pronunciation training to enhance your fluency. With experienced instructors guiding you through role-playing exercises and listening comprehension activities, you'll gain the skills and confidence needed to engage in everyday conversations and navigate various social situations in Hindi.</p>
+         <h2>Who Should Enroll?</h2>
+         <ul>
+            <li>Individuals who want to improve their spoken Hindi for everyday conversations.</li>
+            <li>Travelers planning to visit Hindi-speaking regions and needing practical language skills.</li>
+            <li>Professionals working in environments where Hindi is commonly spoken.</li>
+            <li>Language enthusiasts looking to enhance their conversational fluency and pronunciation.</li>
+            <li>Students seeking to supplement their Hindi language studies with practical speaking practice.</li>
         </ul>
         <h2>Course Details</h2>
         <ul>
-            <li>Thorough coverage of Prathamic syllabus outlined by Dakshin Bharat Hindi Prachara Sabha.</li>
-            <li>Comprehensive study materials including practice papers, tests, and quizzes.</li>
-            <li>Live interactive classes with experienced Hindi educators.</li>
-            <li>Focus on language fluency, grammar, and vocabulary.</li>
-            <li>Personalized attention and feedback to address individual learning needs.</li>
-            <li>Proven strategies to excel in the Prathamic exam.</li>
+            <li>Interactive speaking sessions focused on everyday conversational skills.</li>
+            <li>Real-life dialogues and situational practice, including greetings, shopping, and travel scenarios.</li>
+            <li>Pronunciation and accent training to improve clarity and understanding.</li>
+            <li>Role-playing exercises to build confidence in speaking Hindi in various contexts.</li>
+            <li>Listening comprehension activities using diverse audio clips and conversations.</li>
+            <li>Personalized feedback and correction to refine speaking abilities and achieve fluency.</li>
         </ul>
     </div>
     <footer>
-        <div class="footer-container">
+        <div class="footer-container" style="background: #05559c; color: white; padding: 20px 0;">
             <div class="footer-links">
                 <h3>Quick Links</h3>
                 <ul>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> About Us</a></li>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> Contact Us</a></li>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> Privacy Policy</a></li>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> Terms & Condition</a></li>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> Other Policies</a></li>
-                    <li><a href="#"><img src="/static/arrow.png" alt="Arrow"> FAQs & Help</a></li>
+                    <li><a href="{{ url_for('aboutus') }}"><img src="/static/arrow.png" alt="Arrow"> About Us</a></li>
+                    <li><a href="{{ url_for('contact') }}"><img src="/static/arrow.png" alt="Arrow"> Contact Us</a></li>
+                    <li><a href="{{ url_for('PrivacyPolicy') }}"><img src="/static/arrow.png" alt="Arrow"> Privacy Policy</a></li>
+                    <li><a href="{{ url_for('TermsCondition') }}"><img src="/static/arrow.png" alt="Arrow"> Terms & Condition</a></li>
+                    <li><a href="{{ url_for('otherpolicies') }}"><img src="/static/arrow.png" alt="Arrow"> Other Policies</a></li>
+                    <li><a href="{{ url_for('FAQs') }}"><img src="/static/arrow.png" alt="Arrow"> FAQs & Help</a></li>
                 </ul>
             </div>
             <div class="footer-contact">
@@ -337,15 +340,17 @@ header img {
                 </div>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p>© Hindo.in, All Right Reserved. Designed By Hindo.in</p>
-            <div class="footer-links-right">
-                <a href="#">Home</a>
-                <span>|</span>
-                <a href="#">Cookies</a>
-                <span>|</span>
-                <a href="#">FAQs</a>
-            </div>
+        <p></p>
+        <div class="footer-bottom" style="background: #05559c; color: white; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center;">
+            <p><span style="text-decoration: underline;">© Hindo.in</span>, All Right Reserved. Designed By Hindo.in
+                <div class="footer-links-right">
+                    <a href="{{ url_for('landing_page') }}" style="color: white; margin-right: 10px;">Home</a>
+                    <span style="color: white; margin-right: 10px;">|</span>
+                    <a href="{{ url_for('cookies') }}" style="color: white; margin-right: 10px;">Cookies</a>
+                    <span style="color: white; margin-right: 10px;">|</span>
+                    <a href="{{ url_for('FAQs') }}" style="color: white;">FAQs</a>
+                </div>
+                
         </div>
     </footer>
     <script>
